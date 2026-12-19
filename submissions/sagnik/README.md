@@ -9,6 +9,9 @@
 - Figma Design Link: https://www.figma.com/design/5qmTtZBFSwoYIKJDVP6RCt/student-plan-2.O?node-id=2-66&t=0RRtx0MmI4r1GKUj-1
 ## Prototype Link: https://www.figma.com/proto/5qmTtZBFSwoYIKJDVP6RCt/student-plan-2.O?node-id=2-66&t=0RRtx0MmI4r1GKUj-1
 
+## Design Preview: 
+<img width="1868" height="456" alt="Screenshot 2026-12-19 214129" src="https://github.com/user-attachments/assets/4eddba41-6297-4738-8a04-f74e455eadfd" />
+
 
 ### All Screens
 <img width="1013" height="707" alt="Screenshot 2026-12-19 210231" src="https://github.com/user-attachments/assets/3d5c0e79-8515-4697-aedd-0ba2134938ac" />
